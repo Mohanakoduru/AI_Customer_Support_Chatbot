@@ -1,0 +1,5 @@
+Menu: We serve pizza, burgers, pasta, and salads.
+Opening hours: 10 AM to 11 PM every day.
+Delivery time: 30–45 minutes.
+Pricing: Average cost is ₹250 per person.
+Refund policy: Refunds available within 24 hours for canceled orders.
